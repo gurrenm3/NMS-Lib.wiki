@@ -1,6 +1,6 @@
------
-
 This page will teach you how to get started using Reloaded 2 and NMSLib to make your own mods!
+
+-----
 
 ### Steps to get started
 
