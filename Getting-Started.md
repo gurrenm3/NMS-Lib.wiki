@@ -34,4 +34,11 @@ Here you will learn how to add the API to Reloaded 2:
 In this section you'll learn how to make your own Reloaded 2 mods that use NMS Lib:
 
 1. Make sure you've completed all of the previous steps
-2. 
+2. Close Visual Studio down.
+3. Download the No Man's Sky mod template. You can get it [here](https://github.com/gurrenm3/NMS-Lib/blob/master/NMS%20Mod%20Template.zip). You want to download it to your Visual Studio Templates folder. You can find it in you ``"My Documents\Visual Studio 2019\Templates\ProjectTemplates``
+4. Open Visual Studio, click **Create New Project**. At the top of the "New Project Window", type NMS in the search bar. Click on "NMS Mod Template". From here create the project like normal. 
+
+Once the project is completed being created, you will have to fix the references to NMS Lib. 
+
+5. In the Solution Explorer of your project, right click on the Project References, click Add Reference, go to ``Mods/NMS Lib`` in Reloaded 2. Add a reference to ``NMS Lib.dll`` and ``NMSLib.Interfaces.dll``
+6. Once resolving the references all of the errors should be resolved. You should now be able to make your NMS Mods using Reloaded 2 and NMS Lib
