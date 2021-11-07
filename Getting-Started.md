@@ -23,7 +23,7 @@ At this point you are ready and able to play NMS modded with Reloaded 2.
 Here you will learn how to add the API to Reloaded 2:
 
 1. Close Reloaded 2 Mod Manager.
-2. Download the [latest release](https://github.com/gurrenm3/NMS-Lib/releases/latest) of NMS Lib. Save it to the mods folder in your Reloaded 2 directory.
+2. Download the [latest release](https://github.com/gurrenm3/NMS-Lib/releases/latest) of NMS Lib. Save it to the mods folder in your Reloaded 2 directory. You'll want to extract all the files to a new directory in the mods folder called NMS Lib.
 3. Open Reloaded 2 Mod Manager. On the left side of the window click on the No Man's Sky icon to make it your active game. 
 4. Enable NMS Lib by clicking the checkbox next to it. Make sure it's a red checkbox with a ``+`` in it.
 
